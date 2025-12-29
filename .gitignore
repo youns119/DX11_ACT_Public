@@ -1,0 +1,16 @@
+﻿################################################################################
+# 이 .gitignore 파일은 Microsoft(R) Visual Studio에서 자동으로 만들어졌습니다.
+################################################################################
+
+/Framework/Tool_Animation/Bin/Resources/Models/PartObjects
+
+# Bin Folders
+
+Framework/Client/Bin**
+Framework/Engine/Bin**
+Framework/Engine/ThirdPartyDll**
+Framework/Engine/ThirdPartyLib**
+Framework/Tool_Animation/Bin**
+Framework/Tool_Effect/Bin**
+Framework/Tool_Map/Bin**
+Framework/Tool_UI/Bin**
